@@ -13,7 +13,9 @@ I build reusable foundations for web products through [IMIXIMIK](https://imiximi
 
 ## How I work with AI
 
-I use AI as a practical development tool to explore options, prototype ideas, and help draft tests. I set the requirements, make the technical decisions, review the output, and verify changes before shipping. I keep sensitive data out of prompts and follow each project's rules on AI use. I document where AI contributed and what I verified.
+IMIXIMIK is where I explore what AI can make possible in code, design, and visual storytelling. I push creative tools to see what they can do, then test where they fall short. I also use AI as a tutor to work through Rust exercises and deepen my understanding of JavaScript. I can get past syntax questions faster and spend more time on how the code works.
+
+Human oversight is essential to how I build. AI can help me prototype and draft tests, but it can also drift from the requirements, miss edge cases, or suggest insecure code. I set the scope, make the technical decisions, review diffs, and run tests before shipping. I pay particular attention to permissions, secrets, and failure cases. I keep sensitive data out of prompts, follow each project's rules on AI use, and document where AI contributed and what I verified.
 
 ## Toolkit
 
