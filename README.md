@@ -9,7 +9,7 @@ I build reusable foundations for web products through [IMIXIMIK](https://imiximi
 ## Selected projects
 
 - **[IMIXIMIK Core Stack](https://github.com/maissoumaboudrare/imiximik-core-stack)** — A reusable SaaS starter with Next.js, Supabase, Stripe, and an authenticated text-generation API with usage limits. The repository includes automated tests, GitHub Actions, and a threat model.
-- **[combos.click](https://github.com/maissoumaboudrare/comboss)** — A web app for fighting game players to discover, share, and vote on combos, starting with Street Fighter 6.
+- **[comboss.click](https://github.com/maissoumaboudrare/comboss)** — A web app for fighting game players to discover, share, and vote on combos, starting with Street Fighter 6.
 
 ## How I work with AI
 
