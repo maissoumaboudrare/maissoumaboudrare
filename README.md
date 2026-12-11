@@ -1,44 +1,25 @@
 # maïssoumx.
 
-**CREATIVE DEVELOPER / AI EXPLORER**
+**Full Stack Developer & AI System Builder**
 
-### CODE. CREATE. EXPLORE.
+I'm a France-based developer building web applications with TypeScript, React, and Next.js. I draw on a decade of web design experience to build interfaces, backend services, and workflows that connect them.
 
-Building at the intersection of **code, artificial intelligence and visual creativity.**
+I build reusable foundations for web products through [IMIXIMIK](https://imiximik.com), my independent studio for code, AI, and visual storytelling.
 
-France-based creative developer with 10+ years of experience in web design and development. Now exploring generative AI, visual storytelling and creative automation.
+## Selected projects
 
----
+- **[IMIXIMIK Core Stack](https://github.com/maissoumaboudrare/imiximik-core-stack)** — A reusable SaaS starter with Next.js, Supabase, Stripe, and an authenticated text-generation API with usage limits. The repository includes automated tests, GitHub Actions, and a threat model.
+- **[combos.click](https://github.com/maissoumaboudrare/comboss)** — A web app for fighting game players to discover, share, and vote on combos, starting with Street Fighter 6.
 
-### 01 / WHAT I DO
+## How I work with AI
 
-| DEVELOPMENT | GENERATIVE AI | AUTOMATION |
-|---|---|---|
-| Web experiences & interactive interfaces | Visual experiments, images & video | Creative workflows & connected tools |
+I use AI as a practical development tool to explore options, prototype ideas, and help draft tests. I set the requirements, make the technical decisions, review the output, and verify changes before shipping. I keep sensitive data out of prompts and follow each project's rules on AI use. I document where AI contributed and what I verified.
 
-### 02 / THE TOOLKIT
+## Toolkit
 
-**Development**  
-`JavaScript` `TypeScript` `React` `Next.js` `Node.js` `Tailwind CSS`
+**Development** · TypeScript, React, Next.js, Node.js, PostgreSQL, Supabase, Tailwind CSS  
+**Design and creative coding** · Figma, GSAP, Three.js
 
-**Creative**  
-`GSAP` `Three.js` `Figma` `Photoshop`
+## Contact
 
-**Exploring**  
-`Generative AI` `AI Workflows` `Automation`
-
-### 03 / CURRENTLY EXPLORING
-
-**imiximik** — An independent creative studio and experimental playground for code, AI and visual storytelling.
-
-[Explore imiximik](https://imiximik.com)
-
----
-
-### 04 / FIND ME
-
-[LinkedIn](https://www.linkedin.com/in/maissoum-aboudrare/) · [Instagram](https://www.instagram.com/imiximik) · [YouTube](https://www.youtube.com/@maissoum) · [Threads](https://www.threads.net/@maissoum.dev) · [Behance](https://www.behance.net/art-to-code) · [Dribbble](https://dribbble.com/art-to-code) · [Dev.to](https://dev.to/rardooba)
-
----
-
-*POWERED BY CURIOSITY. BUILT THROUGH EXPERIMENTATION.*
+[LinkedIn](https://www.linkedin.com/in/maissoum-aboudrare/) · [IMIXIMIK](https://imiximik.com) · [YouTube](https://www.youtube.com/@maissoum) · [Behance](https://www.behance.net/art-to-code) · [Dev.to](https://dev.to/rardooba)
